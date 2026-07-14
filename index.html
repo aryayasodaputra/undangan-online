@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Ngurah Satria & Luh Arya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Work+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Musik Latar -->
+    <audio id="bg-music" loop>
+        <source src="music/Dek Ulik – Satya ( Official Music Video) - Januadi Record.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Tombol Kontrol Musik (Awalnya tersembunyi) -->
+    <button id="music-control" class="music-control hidden">🎵</button>
+
+    <!-- 1. POP UP BUKA UNDANGAN (COVER) -->
+    <div id="cover" class="cover-screen">
+        <div class="cover-content">
+            <h3>Undangan Pernikahan</h3>
+            <h1>Ngurah Satria & Luh Arya</h1>
+
+            <div class="guest-box">
+                <p>Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+                <h2 id="guest-name">Nama Tamu</h2>
+            </div>
+
+            <button id="btn-open" class="btn">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- CONTAINER UTAMA -->
+    <div class="container">
+
+        <!-- 2. BAGIAN TULISAN DOA (SLOKA HINDU) -->
+        <section class="prayer-section">
+            <div class="prayer-content">
+                <!-- Teks Sloka Utama -->
+                <p class="prayer-text"
+                    style="font-weight: 500; font-size: 1rem; color: var(--primary); margin-bottom: 15px;">
+                    Ihaiva stam mā vi yaustam,<br>
+                    Visvām āyur vyasnutam.<br>
+                    Krindantau putrair naptrbhih,<br>
+                    Modamānau sve grhe.
+                </p>
+                <!-- Sumber Sloka -->
+                <p class="prayer-source" style="margin-bottom: 20px;">(Rgveda : X.85.42)</p>
+
+                <!-- Arti Sloka -->
+                <p class="prayer-translation"
+                    style="font-style: italic; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                    "Wahai pasangan suami-isteri, semoga kalian tetap bersatu dan tidak pernah terpisahkan. Semoga
+                    kalian mencapai hidup penuh kebahagiaan, tinggal di rumah yang penuh kegembiraan bersama seluruh
+                    keturunanmu."
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. BAGIAN NAMA MEMPELAI -->
+        <section class="couple-section">
+            <h2 class="section-title">Om Swastyastu</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+                Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa Tuhan yang Maha Esa, kami bermaksud mengundang
+                Bapak/Ibu/Saudara/i pada Upacara Pawiwahan/Pernikahan putra & putri kami. kami:
+            </p>
+
+            <!-- Mempelai Pria -->
+            <div class="mempelai-card">
+                <img class="mempelai-img" src="image/man.jpg" alt="Mempelai Pria">
+                <h3 class="mempelai-name">Ngurah Satria</h3>
+                <p class="mempelai-parents">Putra Pertama dari Bapak ... & Ibu ...</p>
+            </div>
+
+            <div class="divider-ampersand">&</div>
+
+            <!-- Mempelai Wanita -->
+            <div class="mempelai-card">
+                <img class="mempelai-img" src="image/woman.jpg" alt="Mempelai Wanita">
+                <h3 class="mempelai-name">Luh Arya Kurnia Dewi</h3>
+                <p class="mempelai-parents">Putri Pertama dari Bapak I Wayan Suastika & Ibu Wayan Tawa</p>
+            </div>
+        </section>
+
+        <!-- 4. HITUNG MUNDUR -->
+        <section class="countdown-section">
+            <h2 class="section-title">Menuju Hari Bahagia</h2>
+
+            <div class="countdown-grid">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">Hari</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">Jam</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">Menit</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">Detik</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TANGGAL & LOKASI ACARA -->
+        <section class="event-section">
+            <h2 class="section-title">Acara</h2>
+
+            <!-- Akad Nikah -->
+            <div class="event-card">
+                <span class="event-icon">💍</span>
+                <h3 class="event-name">Upacara / Resepsi</h3>
+                <div class="event-details">
+                    <p><strong>Sabtu, 20 September 2026</strong></p>
+                    <p>Detail waktu disini...</p>
+                </div>
+
+                <!-- PETA INTERAKTIF (Ganti src di bawah ini dengan hasil copy dari Google Maps) -->
+                <div class="map-wrapper" style="margin-bottom: 15px; border-radius: 8px; overflow: hidden;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.944357736345!2d115.0894!3d-8.1124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMDYnNDQuNiJTIDExNcKwMDUnMjEuOCJF!5e0!3m2!1sid!2sid!4v1620000000000!5m2!1sid!2sid"
+                        width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+
+                <a href="https://maps.app.goo.gl/VEW6U4FNvj3P3c8k7" target="_blank" class="btn"
+                    style="padding: 8px 20px; font-size: 0.85rem;">Petunjuk Jalan (Google Maps)</a>
+            </div>
+        </section>
+
+        <!-- 6. GALLERY FOTO (ARTISTIC ASYMMETRIC GRID) -->
+        <section class="gallery-section">
+            <h2 class="section-title">Galeri Foto</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 25px;">
+                Momen-momen bahagia kami yang terabadikan.
+            </p>
+
+            <div class="gallery-grid">
+                <!-- Foto 1: Ukuran Standar -->
+                <img class="gallery-item" src="image/gallery1.jpg" alt="Gallery 1">
+
+                <!-- Foto 2: Memanjang ke bawah (Tall) -->
+                <img class="gallery-item tall" src="image/gallery2.jpg" alt="Gallery 2">
+
+                <!-- Foto 3: Melebar ke samping (Wide) -->
+                <img class="gallery-item wide" src="image/gallery3.jpg" alt="Gallery 3">
+
+                <!-- Foto 4: Ukuran Standar -->
+                <img class="gallery-item" src="image/gallery4.jpg" alt="Gallery 4">
+
+                <!-- Foto 5: Memanjang ke bawah (Tall) -->
+                <img class="gallery-item tall" src="image/gallery1.jpg" alt="Gallery 5">
+
+                <!-- Foto 6: Ukuran Standar -->
+                <img class="gallery-item" src="image/gallery2.jpg" alt="Gallery 6">
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Terima kasih atas kehadiran & doa restu Anda.</p>
+            <p style="margin-top: 10px; font-size: 0.75rem;">Made with ♥ by Arya Yasoda</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const btnOpen = document.getElementById("btn-open");
+            const cover = document.getElementById("cover");
+            const bgMusic = document.getElementById("bg-music");
+            const musicControl = document.getElementById("music-control");
+            const guestNameTag = document.getElementById("guest-name");
+
+            // 1. Ambil nama tamu dari URL kustom (?to=Nama+Tamu)
+            const urlParams = new URLSearchParams(window.location.search);
+            const guestName = urlParams.get("to");
+            if (guestName) {
+                guestNameTag.textContent = decodeURIComponent(guestName);
+            } else {
+                guestNameTag.textContent = "Tamu Undangan";
+            }
+
+            // 2. Logic Buka Undangan
+            btnOpen.addEventListener("click", () => {
+                cover.style.transform = "translateY(-100%)";
+                musicControl.classList.remove("hidden");
+                playMusic();
+
+                setTimeout(() => {
+                    cover.style.display = "none";
+                }, 800);
+            });
+
+            // 3. Control Musik
+            let isPlaying = false;
+            function playMusic() {
+                bgMusic.play().then(() => {
+                    isPlaying = true;
+                    musicControl.textContent = "🎵";
+                }).catch(err => console.log("Autoplay blocked:", err));
+            }
+
+            function pauseMusic() {
+                bgMusic.pause();
+                isPlaying = false;
+                musicControl.textContent = "🔇";
+            }
+
+            musicControl.addEventListener("click", () => {
+                if (isPlaying) {
+                    pauseMusic();
+                } else {
+                    playMusic();
+                }
+            });
+
+            // 4. Hitung Mundur (Countdown)
+            // Set target tanggal acara (12 Desember 2026)
+            const targetDate = new Date("Dec 12, 2026 09:00:00").getTime();
+
+            const countdownInterval = setInterval(() => {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60 * 1000)); // wait, division mistake in millisecond conversions
+                // Correct calculations:
+                const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById("days").textContent = String(d).padStart(2, '0');
+                document.getElementById("hours").textContent = String(h).padStart(2, '0');
+                document.getElementById("minutes").textContent = String(m).padStart(2, '0');
+                document.getElementById("seconds").textContent = String(s).padStart(2, '0');
+
+                if (distance < 0) {
+                    clearInterval(countdownInterval);
+                    document.getElementById("days").textContent = "00";
+                    document.getElementById("hours").textContent = "00";
+                    document.getElementById("minutes").textContent = "00";
+                    document.getElementById("seconds").textContent = "00";
+                }
+            }, 1000);
+        });
+    </script>
+</body>
+
+</html>
